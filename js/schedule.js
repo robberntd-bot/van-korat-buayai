@@ -1,5 +1,5 @@
 // โหลดข้อมูลตารางจาก JSON
-fetch('data/schedule.json')
+fetch('data/chedule.json')
   .then(res => {
     if (!res.ok) throw new Error('ไม่พบข้อมูล');
     return res.json();
